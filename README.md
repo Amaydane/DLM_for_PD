@@ -50,12 +50,6 @@ World Bank indicators):
 | Covariates | `GDP`, `Alcohol`, ` HIV/AIDS`, `Schooling` or `Total expenditure` (whichever is not the treatment) |
 | Excluded | `Population`, `Adult Mortality`, `infant deaths`, `under-five deaths`, ` BMI `, `thinness*`, `Measles`, `Hepatitis B`, `Diphtheria`, `percentage expenditure`, `Income composition of resources`, `Status` |
 
-**Why excluded.** Mortality / thinness / BMI are components or mediators of the
-outcome ("bad controls"); immunisation columns are mediators; `percentage expenditure`
-is mechanically `GDP × Total expenditure / 100`; `Income composition of resources`
-overlaps with schooling; `Status` is time-invariant and absorbed by fixed effects.
-`Population` is dropped because digit-drop corruption affects almost every country
-and it is a weak confounder once country effects are removed.
 ---
 
 ## 3. Requirements
